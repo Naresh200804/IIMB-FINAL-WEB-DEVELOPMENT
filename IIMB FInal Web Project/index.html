@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Light &amp; Living — Architectural &amp; Decorative Lighting Studio | HSR Layout, Bengaluru</title>
+  <meta
+    name="description"
+    content="Light & Living Bengaluru — Flagship lighting showroom in HSR Layout, Outer Ring Road. Explore smart LED chandeliers, marble wall sconces, pendant lights & architectural lighting."
+  />
+
+  <!-- Typography: Geometric Grotesk + Expressive Editorial Serif (Fraunces) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Fraunces:ital,opsz,SOFT,WONK,wght@1,9..144,0,1,400..500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       1. SITE OPENER / STARTING ANIMATION CURTAIN (.site-opener)
+       ===================================================================== -->
+  <div id="site-opener" class="site-opener" aria-hidden="true">
+    <div class="site-opener__frame">
+      <div class="site-opener__kicker">LIGHT &amp; LIVING · HSR LAYOUT, BENGALURU</div>
+      <div class="site-opener__headline-wrap">
+        <div class="site-opener__headline">
+          Sculpting spaces with <em>luminous</em> precision.
+        </div>
+        <div class="site-opener__edge-shadow"></div>
+      </div>
+      <div class="site-opener__bar">
+        <div class="site-opener__bar-fill"></div>
+      </div>
+      <button
+        id="opener-skip"
+        type="button"
+        style="margin-top:24px;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.45);"
+      >
+        Enter Showroom →
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       2. FLOATING HEADER & FULLSCREEN CLIP-PATH NAVIGATION
+       ===================================================================== -->
+  <header id="page-top-header" class="page-top-header">
+    <a href="#top" class="brand-mark page-top-header__inner-item" aria-label="Light & Living Home">
+      <img
+        class="brand-mark__img"
+        src="assets/images/categories/logo.png"
+        alt="Light & Living Logo"
+      />
+      <span class="brand-mark__tag">HSR Layout · Bengaluru</span>
+    </a>
+
+    <div class="header-actions page-top-header__inner-item">
+      <a
+        href="tel:+917795037278"
+        class="header-quick-btn header-quick-btn--label-hide"
+        aria-label="Call 077950 37278"
+      >
+        <span>Call 077950 37278</span>
+      </a>
+      <a
+        href="https://wa.me/917795037278?text=Hi%20Light%20%26%20Living!%20I%20would%20like%20to%20enquire%20about%20your%20lighting%20collection."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="header-quick-btn header-quick-btn--wa header-quick-btn--label-hide"
+      >
+        <span>WhatsApp</span>
+      </a>
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        type="button"
+        aria-label="Open Navigation Menu"
+      >
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen Clip-Path Navigation Overlay -->
+  <div id="page-menu" class="page-menu" aria-hidden="true">
+    <div class="page-menu__container">
+      <div class="page-menu__top">
+        <a href="#top" class="brand-mark" data-menu-link>
+          <img class="brand-mark__img" src="assets/images/categories/logo.png" alt="Light & Living" />
+          <span class="brand-mark__tag">Sector 1, HSR Layout</span>
+        </a>
+        <button id="menu-close" class="page-menu__close" type="button" aria-label="Close Menu">×</button>
+      </div>
+
+      <div class="page-menu__grid">
+        <div>
+          <nav class="page-menu__nav" aria-label="Primary Navigation">
+            <a class="page-menu__link" href="#expertise" data-menu-link>
+              <span class="page-menu__link-text" data-text="Expertise">Expertise</span>
+              <span class="page-menu__link-num">01</span>
+            </a>
+            <a class="page-menu__link" href="#collections" data-menu-link>
+              <span class="page-menu__link-text" data-text="Installations">Installations</span>
+              <span class="page-menu__link-num">02</span>
+            </a>
+            <a class="page-menu__link" href="#products" data-menu-link>
+              <span class="page-menu__link-text" data-text="Catalogue">Catalogue</span>
+              <span class="page-menu__link-num">03</span>
+            </a>
+            <a class="page-menu__link" href="#showroom" data-menu-link>
+              <span class="page-menu__link-text" data-text="HSR Showroom">HSR Showroom</span>
+              <span class="page-menu__link-num">04</span>
+            </a>
+            <a class="page-menu__link" href="#site-footer" data-menu-link>
+              <span class="page-menu__link-text" data-text="Contact">Contact</span>
+              <span class="page-menu__link-num">05</span>
+            </a>
+          </nav>
+
+          <div class="page-menu__socials">
+            <a class="page-menu__social" href="tel:+917795037278">Call 077950 37278 →</a>
+            <a
+              class="page-menu__social"
+              href="https://wa.me/917795037278?text=Hi%20Light%20%26%20Living!%20I%20would%20like%20to%20visit%20your%20HSR%20Layout%20showroom."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp Chat →
+            </a>
+            <a
+              class="page-menu__social"
+              href="https://instagram.com/lightsandliving_store"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram →
+            </a>
+            <a
+              class="page-menu__social"
+              href="https://maps.app.goo.gl/GdfxRpAWAtq96m7J7?g_st=aw"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Maps →
+            </a>
+          </div>
+        </div>
+
+        <div class="page-menu__cards">
+          <div class="page-menu__cards-stack">
+            <a href="#products" class="menu-feature-card" data-menu-link>
+              <img src="assets/images/categories/chandelier.jpg" alt="Modern Chandeliers" />
+              <span class="menu-feature-card__label">Signature Collection</span>
+              <span class="menu-feature-card__title">Chandeliers</span>
+            </a>
+            <a href="#products" class="menu-feature-card" data-menu-link>
+              <img src="assets/images/categories/wall-lights.jpg" alt="Wall Lamps & Sconces" />
+              <span class="menu-feature-card__label">Ambient Layers</span>
+              <span class="menu-feature-card__title">Wall Sconces</span>
+            </a>
+          </div>
+          <a href="#showroom" class="menu-feature-card menu-feature-card--tall" data-menu-link>
+            <img src="assets/images/showroom/main-floor.jpg" alt="Light & Living HSR Showroom Floor" />
+            <span class="menu-feature-card__label">Open Daily · 10:30 AM – 8:00 PM</span>
+            <span class="menu-feature-card__title">Visit HSR Showroom</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Right-Edge Google Rating Tab (Inspired by yoointerior W. Honors tab) -->
+  <a
+    href="#showroom"
+    class="showroom-badge"
+    aria-label="4.4 Stars from 830 Google Reviews"
+  >
+    <span class="showroom-badge__score">4.4 ★</span>
+    <span class="showroom-badge__text">830 Reviews</span>
+  </a>
+
+  <!-- =====================================================================
+       3. HERO SECTION (.hero) — 100svh Dark Immersion
+       ===================================================================== -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          class="hero__slide is-active"
+          src="assets/images/categories/hero-chandelier.jpg"
+          alt="Light & Living Architectural Chandelier Showcase"
+        />
+        <img
+          class="hero__slide"
+          src="assets/images/showroom/main-floor.jpg"
+          alt="Light & Living HSR Layout Showroom Interior"
+        />
+        <img
+          class="hero__slide"
+          src="assets/images/showroom/exterior.jpg"
+          alt="Light & Living HSR Layout Storefront"
+        />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="hero__top">
+        <a
+          href="https://maps.app.goo.gl/GdfxRpAWAtq96m7J7?g_st=aw"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hero__location-pill"
+        >
+          <span class="hero__dot"></span>
+          <span>Outer Ring Rd · HSR Layout, Bengaluru · Open 10:30 AM – 8 PM</span>
+        </a>
+      </div>
+
+      <div class="hero__center">
+        <h1 class="hero__statement">
+          <span class="line-mask">
+            <span class="line-reveal">Illuminating architecture</span>
+          </span>
+          <span class="line-mask">
+            <span class="line-reveal">with <em>sculptural</em> warmth</span>
+          </span>
+          <span class="line-mask">
+            <span class="line-reveal">across Bengaluru.</span>
+          </span>
+        </h1>
+        <p class="hero__sub">
+          Experience statement crystal &amp; alabaster chandeliers, marble wall sconces, pendant drops,
+          and bespoke architectural lighting live at our HSR Layout flagship showroom.
+        </p>
+        <div class="hero__cta-row">
+          <a href="tel:+917795037278" class="hero-pill-link hero-pill-link--primary">
+            <span>Call 077950 37278</span>
+            <span>→</span>
+          </a>
+          <a
+            href="https://wa.me/917795037278?text=Hi%20Light%20%26%20Living!%20I%27d%20like%20expert%20lighting%20advice%20for%20my%20space."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hero-pill-link hero-pill-link--wa"
+          >
+            <span>WhatsApp Specialist</span>
+            <span>→</span>
+          </a>
+          <a
+            href="https://maps.app.goo.gl/GdfxRpAWAtq96m7J7?g_st=aw"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hero-pill-link hero-pill-link--wa"
+          >
+            <span>Showroom Directions</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__bottom">
+        <a href="#expertise" class="hero__anchor" data-text="EXPERTISE">EXPERTISE</a>
+
+        <div class="hero__scroll" aria-hidden="true">
+          <span class="hero__scroll-label">SCROLL DOWN</span>
+          <div class="hero__scroll-track">
+            <div class="hero__scroll-pulse"></div>
+          </div>
+        </div>
+
+        <a href="#products" class="hero__anchor" data-text="CATALOGUE">CATALOGUE</a>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. EXPERTISE & LIGHTING PHILOSOPHY (#expertise) — #f9f9f9
+         =================================================================== -->
+    <section id="expertise" class="expertise-section">
+      <div class="expertise-inner">
+        <div class="section-subnav">
+          <span class="section-subnav__item">EXPERTISE</span>
+          <a href="#collections" class="section-subnav__item section-subnav__item--ghost">SHOWROOM</a>
+        </div>
+
+        <div class="expertise-grid">
+          <div>
+            <h2 id="expertise-headline" class="big-copy scroll-reveal">
+              Lighting begins with mood, a room transformed through
+              <span class="big-copy-accent">warmth</span> and
+              <span class="big-copy-accent">craft.</span>
+            </h2>
+            <p id="expertise-desc" class="expertise-desc">
+              From grand multi-tier crystal chandeliers and alabaster linear suspensions to bespoke bedside
+              pendants—every fixture in our HSR Layout showroom is curated for Indian ceiling heights and
+              living spaces.
+            </p>
+            <div class="expertise-cta-wrap">
+              <a
+                id="expertise-cta"
+                href="#products"
+                class="home-cta-button"
+                style="--expanded-w: 224px;"
+                data-apply-filter="chandeliers"
+              >
+                <span id="expertise-cta-label" class="home-cta-button__label">Explore Chandeliers</span>
+                <span class="home-cta-button__arrow">→</span>
+              </a>
+              <a
+                href="tel:+917795037278"
+                style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;text-decoration:underline;text-underline-offset:5px;"
+              >
+                Book Showroom Visit · 077950 37278
+              </a>
+            </div>
+          </div>
+
+          <div class="expertise-tabs" role="tablist" aria-label="Lighting Disciplines">
+            <button
+              class="expertise-tab is-active"
+              type="button"
+              data-tab="decorative"
+              data-text="DECORATIVE"
+              role="tab"
+            >
+              <span class="expertise-tab__meta">01 · CHANDELIERS, PENDANTS &amp; SCONCES</span>
+              DECORATIVE
+            </button>
+            <button
+              class="expertise-tab"
+              type="button"
+              data-tab="architectural"
+              data-text="ARCHITECTURAL"
+              role="tab"
+            >
+              <span class="expertise-tab__meta">02 · TRACKS, MIRROR &amp; OUTDOOR BOLLARDS</span>
+              ARCHITECTURAL
+            </button>
+            <button
+              class="expertise-tab"
+              type="button"
+              data-tab="consultancy"
+              data-text="CONSULTANCY"
+              role="tab"
+            >
+              <span class="expertise-tab__meta">03 · ROOM-BY-ROOM HOME STYLING</span>
+              CONSULTANCY
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. ASYMMETRIC SHOWCASE & OUTLINED MARQUEE (#collections) — #ffffff
+         =================================================================== -->
+    <section id="collections" class="collections-section">
+      <div class="collections-container">
+        <div class="section-subnav">
+          <span class="section-subnav__item section-subnav__item--ghost">WHAT WE CURATE</span>
+          <span class="section-subnav__item">INSTALLATIONS</span>
+        </div>
+
+        <div class="collections-intro">
+          <h2 class="big-copy">
+            Curating <span class="big-copy-accent">luminous</span> centerpieces,
+            tailored for Bengaluru <span class="big-copy-accent">homes.</span>
+          </h2>
+        </div>
+      </div>
+
+      <!-- Dual-direction Infinite Outlined Marquee -->
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-word">LIGHT &amp; LIVING</span>
+          <span class="marquee-word">HSR SHOWROOM</span>
+          <span class="marquee-word">LIGHT &amp; LIVING</span>
+          <span class="marquee-word">HSR SHOWROOM</span>
+        </div>
+      </div>
+      <div class="marquee-band" aria-hidden="true" style="margin-bottom:42px;">
+        <div class="marquee-track marquee-track--reverse">
+          <span class="marquee-word">CHANDELIERS</span>
+          <span class="marquee-word">ARCHITECTURAL</span>
+          <span class="marquee-word">WALL SCONCES</span>
+          <span class="marquee-word">CHANDELIERS</span>
+          <span class="marquee-word">ARCHITECTURAL</span>
+        </div>
+      </div>
+
+      <!-- Asymmetric 3-Row Gallery (using real Google Maps & Store photos) -->
+      <div class="collections-container">
+        <!-- Row 1: 1 Square (49%) + 2 Portrait (24% + 24%) -->
+        <div class="editorial-row editorial-row--row1">
+          <a href="#products" class="project-card project-card--square card-unfold">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="assets/images/showroom/main-floor.jpg"
+                alt="Main Showroom Floor with Amber Ribbed Glass Pendant and Crystal Chandeliers"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__meta">
+              <div>
+                <div class="project-card__tag">Showroom Floor · HSR Layout</div>
+                <div class="project-card__title">Crystal &amp; Ribbed Amber Gallery</div>
+              </div>
+              <span class="project-card__tag">01</span>
+            </div>
+          </a>
+
+          <a href="#products" class="project-card project-card--portrait card-unfold">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="assets/images/showroom/chandelier-entrance.jpg"
+                alt="Grand Entrance Crystal Chandelier and Cascading Pendants"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__meta">
+              <div>
+                <div class="project-card__tag">Double-Height Living</div>
+                <div class="project-card__title">Foyer Cascade</div>
+              </div>
+              <span class="project-card__tag">02</span>
+            </div>
+          </a>
+
+          <a href="#products" class="project-card project-card--portrait card-unfold">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="assets/images/showroom/architectural-aisle.jpg"
+                alt="Architectural Recessed Spots & Outdoor Bollard Section"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__meta">
+              <div>
+                <div class="project-card__tag">Technical &amp; Outdoor</div>
+                <div class="project-card__title">Architectural &amp; Bollards</div>
+              </div>
+              <span class="project-card__tag">03</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Row 2: Right-Aligned Portrait + Square -->
+        <div class="editorial-row editorial-row--row2">
+          <a href="#products" class="project-card project-card--portrait card-unfold">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="assets/images/showroom/pendant-cluster.jpg"
+                alt="Gold, Perforated Metal and Smoked Glass Pendant Cluster"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__meta">
+              <div>
+                <div class="project-card__tag">Dining &amp; Bar Drops</div>
+                <div class="project-card__title">Smoked &amp; Brushed Pendants</div>
+              </div>
+              <span class="project-card__tag">04</span>
+            </div>
+          </a>
+
+          <a href="#products" class="project-card project-card--square card-unfold">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="assets/images/showroom/mesh-chandelier.jpg"
+                alt="Sculptural Warm Golden-Mesh Tiered Pendant Chandelier"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__meta">
+              <div>
+                <div class="project-card__tag">Sculptural Series</div>
+                <div class="project-card__title">Golden Mesh Tiered Luminaire</div>
+              </div>
+              <span class="project-card__tag">05</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Row 3: Split Wide Landscape + Portrait -->
+        <div class="editorial-row editorial-row--row3">
+          <a href="#products" class="project-card project-card--wide card-unfold">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="assets/images/showroom/ring-chandelier.jpg"
+                alt="Concentric Multi-Ring Crystal LED Chandelier"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__meta">
+              <div>
+                <div class="project-card__tag">3-Colour Dimmable LED</div>
+                <div class="project-card__title">Concentric Multi-Ring Crystal Suite</div>
+              </div>
+              <span class="project-card__tag">06</span>
+            </div>
+          </a>
+
+          <a href="#showroom" class="project-card project-card--portrait card-unfold">
+            <div class="project-card__media">
+              <img
+                class="project-card__img"
+                src="assets/images/showroom/exterior.jpg"
+                alt="Light & Living HSR Layout Outer Ring Road Storefront at Night"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__meta">
+              <div>
+                <div class="project-card__tag">Sector 1, HSR Layout</div>
+                <div class="project-card__title">Flagship Storefront</div>
+              </div>
+              <span class="project-card__tag">07</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CURATED PRODUCT CATALOGUE (#products) — Real lightsandliving.com Prices
+         =================================================================== -->
+    <section id="products" class="catalog-section">
+      <div class="catalog-container">
+        <div class="catalog-header">
+          <div>
+            <div class="project-card__tag" style="color:var(--accent-crimson);font-weight:600;margin-bottom:8px;">
+              PRICES DERIVED FROM LIGHTSANDLIVING.COM · EXTRA INSTORE GUIDANCE
+            </div>
+            <h2 class="big-copy" style="font-size:clamp(32px,4vw,64px);">
+              Signature <span class="big-copy-accent" style="font-size:clamp(36px,4.4vw,72px);">Fixtures</span> &amp; Pricing
+            </h2>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter Products by Category">
+            <button class="filter-pill is-active" type="button" data-filter="all">All Lighting</button>
+            <button class="filter-pill" type="button" data-filter="chandeliers">Chandeliers</button>
+            <button class="filter-pill" type="button" data-filter="wall">Wall Lamps</button>
+            <button class="filter-pill" type="button" data-filter="pendant">Pendant Lights</button>
+            <button class="filter-pill" type="button" data-filter="architectural">Mirror &amp; Picture</button>
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid">
+          <!-- Populated cleanly via js/app.js -->
+        </div>
+
+        <div style="margin-top:42px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:24px;border-top:1px solid var(--border-hairline);">
+          <p style="font-size:14px;color:var(--ink-subtle);">
+            Looking for a specific luminaire size, dimmer compatibility, or full-villa quote? Message our HSR team directly.
+          </p>
+          <a
+            href="https://wa.me/917795037278?text=Hi%20Light%20%26%20Living!%20Can%20you%20share%20your%20full%20lighting%20catalogue%20and%20HSR%20showroom%20offers?"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="home-cta-button"
+            style="--expanded-w: 248px;"
+          >
+            <span class="home-cta-button__label">Request Full Catalogue</span>
+            <span class="home-cta-button__arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. HSR LAYOUT SHOWROOM & GOOGLE MAPS + CLIENT REVIEWS (#showroom)
+         =================================================================== -->
+    <section id="showroom" class="showroom-section">
+      <div class="showroom-container">
+        <div class="section-subnav">
+          <span class="section-subnav__item">HSR SHOWROOM</span>
+          <span class="section-subnav__item section-subnav__item--ghost">BENGALURU</span>
+        </div>
+
+        <div class="showroom-grid">
+          <!-- Left: Verified Google Maps Details + Direct Call / WhatsApp -->
+          <div>
+            <div class="showroom-details-card">
+              <div class="rating-strip">
+                <div class="rating-strip__score">4.4</div>
+                <div>
+                  <div class="rating-strip__stars">★★★★☆</div>
+                  <div class="rating-strip__count">Based on 830 verified Google reviews</div>
+                </div>
+              </div>
+
+              <div class="info-list">
+                <div>
+                  <div class="info-item__label">Flagship Showroom Address</div>
+                  <div class="info-item__value">
+                    No. 1571, HSR, Outer Ring Rd, near Dominos Pizza, Sector 1,
+                    Agara Village, HSR Layout, Bengaluru, Karnataka 560102
+                  </div>
+                </div>
+
+                <div>
+                  <div class="info-item__label">Showroom Hours</div>
+                  <div class="info-item__value">
+                    Monday – Sunday · 10:30 AM – 8:00 PM (Open all 7 days)
+                  </div>
+                </div>
+
+                <div>
+                  <div class="info-item__label">Direct Phone &amp; WhatsApp</div>
+                  <div class="info-item__value">
+                    <a href="tel:+917795037278" style="font-weight:700;text-decoration:underline;">077950 37278</a>
+                    &nbsp;·&nbsp;
+                    <a href="mailto:info@lightsandliving.com" style="color:var(--ink-subtle);">info@lightsandliving.com</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-cta-grid">
+                <a href="tel:+917795037278" class="contact-btn contact-btn--call">
+                  <span>Call 077950 37278</span>
+                </a>
+                <a
+                  href="https://wa.me/917795037278?text=Hi%20Light%20%26%20Living!%20I%20would%20like%20to%20visit%20your%20HSR%20Layout%20showroom%20today."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-btn contact-btn--wa"
+                >
+                  <span>WhatsApp Us</span>
+                </a>
+                <a
+                  href="https://maps.app.goo.gl/GdfxRpAWAtq96m7J7?g_st=aw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-btn contact-btn--map"
+                >
+                  <span>Open in Google Maps (HSR Outer Ring Rd) ↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Embedded Map -->
+            <div style="margin-top:20px;border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,0.1);height:260px;">
+              <iframe
+                title="Light & Living HSR Layout Bengaluru Location Map"
+                src="https://www.google.com/maps?q=Light+%26+Living,+No.+1571,+HSR,+Outer+Ring+Rd,+Sector+1,+Agara+Village,+HSR+Layout,+Bengaluru,+Karnataka+560102&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Right: Real Google Maps Showroom Gallery -->
+          <div class="showroom-gallery">
+            <div class="showroom-photo-card showroom-photo-card--wide">
+              <img
+                src="assets/images/showroom/exterior.jpg"
+                alt="Light & Living Storefront Exterior on HSR Outer Ring Road"
+                loading="lazy"
+              />
+              <span class="showroom-photo-card__caption">HSR Layout Outer Ring Road Storefront</span>
+            </div>
+            <div class="showroom-photo-card">
+              <img
+                src="assets/images/showroom/linear-bar.jpg"
+                alt="Linear LED Frame & Marble Globe Suspension Display"
+                loading="lazy"
+              />
+              <span class="showroom-photo-card__caption">Linear &amp; Globe Suspensions</span>
+            </div>
+            <div class="showroom-photo-card">
+              <img
+                src="assets/images/showroom/overlapping-rings.jpg"
+                alt="Overlapping Circular LED Ring Chandelier Display"
+                loading="lazy"
+              />
+              <span class="showroom-photo-card__caption">Geometric LED Rings</span>
+            </div>
+            <div class="showroom-photo-card">
+              <img
+                src="assets/images/showroom/architectural-aisle.jpg"
+                alt="Architectural Wall Sconces and Outdoor Bollard Aisle"
+                loading="lazy"
+              />
+              <span class="showroom-photo-card__caption">Architectural &amp; Garden Bollards</span>
+            </div>
+            <div class="showroom-photo-card">
+              <img
+                src="assets/images/showroom/installed-residence.jpg"
+                alt="Client Home Installation — Multi-Tier Crystal Ring Chandelier"
+                loading="lazy"
+              />
+              <span class="showroom-photo-card__caption">Bengaluru Home Installation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Customer Reviews from Google Maps Listing -->
+        <div class="reviews-grid">
+          <article class="review-card card-unfold">
+            <p class="review-card__quote">
+              “I purchased 8 lights including 1 chandelier for my new home. All of them are really
+              beautiful. Staff at their HSR showroom were patient and supportive from our first visit
+              until every light was fixed at home.”
+            </p>
+            <div>
+              <div class="review-card__author">Priyanka Pramanick</div>
+              <div class="review-card__meta">Google Local Guide · ★★★★★</div>
+            </div>
+          </article>
+
+          <article class="review-card card-unfold">
+            <p class="review-card__quote">
+              “Right choice to get lights for your home. Very vast and unique collection at HSR Layout,
+              with complete explanation on each product—and they suggest the right fixtures for every room.”
+            </p>
+            <div>
+              <div class="review-card__author">Karthik HD</div>
+              <div class="review-card__meta">Verified Customer · ★★★★★</div>
+            </div>
+          </article>
+
+          <article class="review-card card-unfold">
+            <p class="review-card__quote">
+              “Found a really good variety of wall lights that suit your house room-wise and aesthetically.
+              Staff is very humble and patient, and the designs transformed our rooms completely.”
+            </p>
+            <div>
+              <div class="review-card__author">Raksha Shirolkar</div>
+              <div class="review-card__meta">Verified Customer · ★★★★★</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       8. EDITORIAL FOOTER WITH POINTER PHOTO TRAIL & MONUMENTAL SUPERGRAPHIC
+       ===================================================================== -->
+  <footer id="site-footer" class="site-footer">
+    <div id="footer-trail-layer" class="footer-trail-layer" aria-hidden="true"></div>
+
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <img
+            src="assets/images/categories/logo.png"
+            alt="Light & Living"
+            style="height:40px;width:auto;margin-bottom:18px;"
+          />
+          <p style="font-size:13.5px;color:var(--ink-subtle);line-height:1.65;max-width:280px;">
+            No. 1571, HSR, Outer Ring Rd, near Dominos Pizza, Sector 1, Agara Village,
+            HSR Layout, Bengaluru, Karnataka 560102
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#expertise">Expertise</a>
+          <a href="#collections">Installations</a>
+          <a href="#products">Catalogue</a>
+          <a href="#showroom">HSR Showroom</a>
+        </nav>
+
+        <div>
+          <div class="footer-col-title">Direct Channels</div>
+          <div class="footer-contact-links">
+            <a href="tel:+917795037278">Call: 077950 37278 →</a>
+            <a
+              href="https://wa.me/917795037278?text=Hi%20Light%20%26%20Living!%20I%20would%20like%20to%20enquire%20about%20lighting."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp: +91 77950 37278 →
+            </a>
+            <a href="mailto:info@lightsandliving.com">info@lightsandliving.com →</a>
+            <a
+              href="https://maps.app.goo.gl/GdfxRpAWAtq96m7J7?g_st=aw"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Maps Directions →
+            </a>
+            <a
+              href="https://instagram.com/lightsandliving_store"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram @lightsandliving_store →
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Instant WhatsApp Inquiry</div>
+          <p style="font-size:14px;color:var(--ink-subtle);line-height:1.5;">
+            Share your name or room requirement to jump straight into a WhatsApp consultation with our HSR showroom.
+          </p>
+          <form id="footer-callback-form" class="footer-callback-form">
+            <input
+              type="text"
+              placeholder="e.g. 3BHK Living Chandelier"
+              aria-label="Your lighting requirement"
+              required
+            />
+            <button type="submit" aria-label="Send to WhatsApp">→</button>
+          </form>
+          <p id="callback-status" style="margin-top:8px;font-size:12px;color:var(--accent-crimson);"></p>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span>LIGHT &amp; LIVING · HSR LAYOUT, BENGALURU</span>
+        <span>OPEN DAILY 10:30 AM – 8:00 PM · +91 77950 37278</span>
+        <span>© 2026 LIGHT &amp; LIVING. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+
+    <!-- Monumental Architectural Supergraphic Strip (yoointerior signature footer base) -->
+    <div class="footer-supergraphic" aria-hidden="true">
+      <div class="supergraphic-track">
+        <div class="supergraphic-block">
+          <span>L&amp;L</span>
+          <span class="supergraphic-pill"></span>
+          <span>BLR</span>
+          <span class="supergraphic-pill"></span>
+        </div>
+        <div class="supergraphic-block">
+          <span>L&amp;L</span>
+          <span class="supergraphic-pill"></span>
+          <span>BLR</span>
+          <span class="supergraphic-pill"></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       9. FLOATING QUICK-CONTACT DOCK (WhatsApp + Call 07795037278)
+       ===================================================================== -->
+  <div id="floating-dock" class="floating-dock" aria-label="Quick Contact Actions">
+    <a href="tel:+917795037278" class="dock-btn dock-btn--call">
+      <span>Call 077950 37278</span>
+    </a>
+    <a
+      href="https://wa.me/917795037278?text=Hi%20Light%20%26%20Living!%20I%20would%20like%20to%20enquire%20about%20your%20lights."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="dock-btn dock-btn--wa"
+    >
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- =====================================================================
+       10. PRODUCT QUICK-SPEC MODAL
+       ===================================================================== -->
+  <div id="spec-modal" class="spec-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="spec-modal__dialog">
+      <button id="modal-close" class="spec-modal__close" type="button" aria-label="Close product specs">×</button>
+      <div class="spec-modal__media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="spec-modal__body">
+        <div>
+          <div id="modal-cat" class="product-card__cat"></div>
+          <h3 id="modal-title" style="font-size:22px;font-weight:700;letter-spacing:-0.03em;margin-top:6px;"></h3>
+          <div style="display:flex;align-items:baseline;gap:12px;margin-top:12px;">
+            <span id="modal-price" style="font-size:26px;font-weight:700;"></span>
+            <span id="modal-mrp" style="font-size:14px;color:var(--ink-muted);text-decoration:line-through;"></span>
+            <span id="modal-discount" style="font-size:11px;font-weight:700;color:var(--accent-crimson);"></span>
+          </div>
+          <div id="modal-specs" class="spec-list"></div>
+        </div>
+        <div class="contact-cta-grid" style="margin-top:8px;">
+          <a id="modal-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="contact-btn contact-btn--wa">
+            <span>Enquire on WhatsApp</span>
+          </a>
+          <a href="tel:+917795037278" class="contact-btn contact-btn--call">
+            <span>Call 077950 37278</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
